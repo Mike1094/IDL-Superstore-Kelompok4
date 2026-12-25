@@ -1,0 +1,31 @@
+# Python & environment
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Jupyter & IDE / OS
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# File praktikum / asesmen pekan lain (di luar Tugas Besar Superstore Kelompok 4)
+handson/
+dataset/Asesmen_FPGrowth.csv
+dataset/BreadBasket_DMS(1).csv
+dataset/Groceries02(2).csv
+hasil/0021_Michael_Eluzai_Situmorang_Asesmen_FPGrowth.ipynb
+
+# Catatan presentasi pribadi (tetap tersimpan lokal saja)
+hasil/panduan_penjelasan_apriori_superstore.md
+
+# File praktikum Pekan 03 Aotizhongxin (bukan notebook Superstore)
+kelompok/Alvin_Estu_Ananta_Pekan03_Praktikum\[QUEST\]_HAC (3).ipynb
